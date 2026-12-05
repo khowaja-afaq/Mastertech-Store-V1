@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* Mastertech Brand Color System (sampled from Brand Identity Board) */
+  --color-brand-green: #0B6E1F;
+  --color-brand-green-light: #43B020;
+  --color-brand-green-dark: #064C14;
+  --color-brand-green-tint: #EEF7F0;
+
+  --color-brand-red: #CC0A12;
+  --color-brand-red-light: #E61C24;
+  --color-brand-red-dark: #9E070D;
+  --color-brand-red-tint: #FDF1F1;
+
+  /* Neutral Warm-White Surface System */
+  --color-brand-canvas: #FAF9F6;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-subtle: #F2F4F2;
+  --color-brand-border: #E2E7E3;
+  --color-brand-ink: #141C16;
+  --color-brand-muted: #4E5B52;
+
+  /* Typography */
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  /* Border Radius matching rounded "M" app icon geometry */
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+
+  /* Soft Ambient Elevation */
+  --shadow-card: 0 2px 12px -2px rgba(6, 76, 20, 0.06), 0 1px 3px rgba(20, 28, 22, 0.04);
+  --shadow-card-hover: 0 12px 28px -8px rgba(6, 76, 20, 0.12), 0 4px 10px -4px rgba(20, 28, 22, 0.06);
+  --shadow-drawer: -12px 0 36px -8px rgba(20, 28, 22, 0.18);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--color-brand-ink);
+    background-color: var(--color-brand-canvas);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-green);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

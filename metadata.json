@@ -1,0 +1,6 @@
+{
+  "name": "Mastertech Store",
+  "description": "Official online storefront for Mastertech and Cheetah consumer electrics by Siddiq Electric Industry. Original quality Insect Killers and SMD LED Bulbs, trusted in Pakistan since 1973.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
